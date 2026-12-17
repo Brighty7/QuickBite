@@ -60,7 +60,7 @@ cd QuickBite
 npm install
 ```
 
-4. Start the backend using:
+4. Start the backend:
 
 ```bash
 cd backend
@@ -78,4 +78,4 @@ Development in progress.
 
 ---
 
-**QuickBite – Discover Deliciousness! 🍕
+**QuickBite – Discover Deliciousness! 🍕**
